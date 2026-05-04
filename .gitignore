@@ -3,3 +3,6 @@ vectordb/
 __pycache__/
 *.pyc
 feedback.log
+
+data/
+chunks/
