@@ -1,0 +1,5 @@
+.venv/
+vectordb/
+__pycache__/
+*.pyc
+feedback.log

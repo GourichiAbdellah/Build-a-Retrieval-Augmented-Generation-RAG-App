@@ -1,0 +1,14 @@
+langchain
+langchain-classic
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-ollama
+chromadb
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
+tiktoken
+streamlit
+requests
